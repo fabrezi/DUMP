@@ -40,6 +40,7 @@ random papers/ articles I found of interest.
 - [khair-list](https://khair-list.alwasila.org/)
 - [Postgres-slow](https://byteofdev.com/posts/making-postgres-slow/)
 - [Python-slow](https://lwn.net/SubscriberLink/1031707/73cb0cf917307a93/)
+- [ML-syllabus](https://kidger.site/thoughts/just-know-stuff/)
 
 ## Physics
 
